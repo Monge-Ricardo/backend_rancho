@@ -1,0 +1,436 @@
+[
+  {
+    "fecha": "2026-03-01",
+    "hoja": "01-03-2026",
+    "desayuno": "SECO DE POLLO , PLATANO MADURO COCINADO, RODAJA DE TOMATE | JUGO DE TAMARINDO",
+    "lunch": "",
+    "almuerzo": "SOPA DE FIDEO CON QUESO | ARROZ CON CHULETA , MENESTRA DE FREJOL, PATACON, ENSALADA DE TOMATE CON CEBOLLA | JUGO DE PINA",
+    "merienda": "ARROZ , PAPAS FRITAS , FILETE DE POLLO , RODAJA DE TOMATE | AGUA AROMATICA",
+    "comensales": {
+      "desayuno": 145,
+      "almuerzo": 144,
+      "merienda": 127,
+      "total_raciones": 416
+    }
+  },
+  {
+    "fecha": "2026-03-02",
+    "hoja": "02-03-2026",
+    "desayuno": "ARROZ CON MAJADO, BISTEC DE CARNE DE CERDO | JUGO DE TAMARINDO, CAFE",
+    "lunch": "EMPANADA DE QUESO Y JUGO DE PINA",
+    "almuerzo": "MENESTRON DE CARNE DE CERDO | ARROZ CON MENESTRA DE LENTEJAS, POLLO BROASTER PATACON, ENSALADA DE RABANO CON PEPINILLO | JUGO DE NARANJILLA Y MONCAIBA",
+    "merienda": "HOT DOG CON PAPAS FRITAS | COCA COLA PERSONAL",
+    "comensales": {
+      "desayuno": 149,
+      "almuerzo": 167,
+      "merienda": 136,
+      "total_raciones": 452
+    }
+  },
+  {
+    "fecha": "2026-03-03",
+    "hoja": "03-03-2026",
+    "desayuno": "MOTE SUCIO ( CHICHARRON , MAPAHUIRA) HUEVO FRITO, CURTIDO DE CEBOLLA Y TOMATE, PORCION DE ARROZ | JUGO DE NARANJILLA, CAFE Y SANDIA",
+    "lunch": "",
+    "almuerzo": "SOPA DE HUESO BLANCO( VERDE, YUCA,CHOCLO) | ARROZ CON SECO DE CARNE DE CERDO , ENSALADA DE RUSA ( FIDEO TORNILLO, VAINITA,ZANAHORIA,MANZANA ,CHOCLO Y JAMON ) | JUGO DE TOMATE DE ARBOL Y DONA",
+    "merienda": "ARROZ CON LOMO SALTEADO( CARNE DE TERNERA , CEBOLLA, PIMIENTO,AJO, PAPA FRITA) | AGUA AROMATICA CON PAN",
+    "comensales": {
+      "desayuno": 179,
+      "almuerzo": 186,
+      "merienda": 136,
+      "total_raciones": 501
+    }
+  },
+  {
+    "fecha": "2026-03-04",
+    "hoja": "04-03-2026",
+    "desayuno": "ARROZ CON ESTOFADO DE RES ( ARVEJA,ZANAHORIA,PAPA) HUEVO FRITO , | QUAKER ( MARACUYA Y CANELA ), CAFE",
+    "lunch": "EMPANADA DE QUESO Y PULP",
+    "almuerzo": "SOPA DE HARINA ARVEJA ( COL,ZANAHORIA,PAPA,HUESO DE CERDO) | ARROZ VERDE, POLLO AL HORNO, ENSALADA DE ZANAHORIA CON REMOLACHA | JUGO DE LIMON Y GELATINA",
+    "merienda": "ARROZ RELLENO (ARVEJA,CERDO,POLLO, ZANAHORIA, SALCHICHA, HUEVO FRITO, PLATANO MADURO FRITO | AGUA AROMATICA",
+    "comensales": {
+      "desayuno": 187,
+      "almuerzo": 199,
+      "merienda": 155,
+      "total_raciones": 541
+    }
+  },
+  {
+    "fecha": "2026-03-05",
+    "hoja": "05-03-2026",
+    "desayuno": "ARROZ CON MAJADO, BISTEC DE CARNE DE CERDO , HUEVO FRITO | JUGO DE NARANJILLA, CAFE",
+    "lunch": "",
+    "almuerzo": "FRITADA | PAPA COCINADA, MOTE , MADURO FRITO, ENSALADA DE TOMATE CON CEBOLLA, AJI DE QUESO | COCA COLA Y PAN DE COCO",
+    "merienda": "ARROZ CON PURE DE PAPA , FILETE DE POLLO , LECHUGA ENSALADA | AGUA AROMATICA",
+    "comensales": {
+      "desayuno": 215,
+      "almuerzo": 172,
+      "merienda": 129,
+      "total_raciones": 516
+    }
+  },
+  {
+    "fecha": "2026-03-06",
+    "hoja": "06-03-2026",
+    "desayuno": "ARROZ CON SECO DE POLLO, YUCA COCINADA, RODAJA DE TOMATE | JUGO DE NARANJILLA, TAPIOCA Y PAN",
+    "lunch": "",
+    "almuerzo": "CREMA DE BROCOLI ( PAPA, LECHE Y QUESO) | ARROZ CON MENESTRA DE FREJOL, CHULETA EN SALSA DE PINA, ENSALADA DE PEPINILLO CON TOMATE | JUGO DE MARACUYA Y GUINEO",
+    "merienda": "ARROZ CON TALLARIN CON POLLO , RODAJA DE TOMATE Y HIERBITA | AGUA AROMATICA Y PAN",
+    "comensales": {
+      "desayuno": 213,
+      "almuerzo": 215,
+      "merienda": 165,
+      "total_raciones": 593
+    }
+  },
+  {
+    "fecha": "2026-03-07",
+    "hoja": "07-03-2026",
+    "desayuno": "ARROZ CON MAJADO Y BISTEC DE CARNE , HUEVO FRITO | JUGO DE NARANJILLA, CAFE",
+    "lunch": "",
+    "almuerzo": "SOPA DE LEGUMBRES ( BROCOLI, NABO, ZANAHORIA,ACELGA, CHOCLO, QUESO Y LECHE) | ARROZ ENCOCADO DE CARNE DE CERDO , PATACONES Y ENSALADA DE LECHUGA CON TOMATE | JUGO DE TOMATE ARBOL, FRUTA NARANJA",
+    "merienda": "ARROZ, CARNE CON VERDURAS Y PAPAS FRITAS | AGUA AROMATICA",
+    "comensales": {
+      "desayuno": 193,
+      "almuerzo": 197,
+      "merienda": 119,
+      "total_raciones": 509
+    }
+  },
+  {
+    "fecha": "2026-03-08",
+    "hoja": "08-03-2026",
+    "desayuno": "DOS BOLONES DE VERDE ( CHICHARRON, MAPAHUIRAY QUESO) HUEVO FRITO , ENSALADA DE CEBOLLA TOMATE Y LECHUGA | CAFE, JUGO DE MORA , YOGURT EN FUNDA",
+    "lunch": "",
+    "almuerzo": "SOPA DE QUESO CON PAPA Y FIDEO | ARROZ CON MENESTRA DE LENTEJA , POLLO AL HORNO, ENSALADA DE PEPINO Y TOMATE | JUGO DE TAMARINDO",
+    "merienda": "ARROZ CON MENESTRA DE FREJOL , SALCHICHA , HUEVO FRITO, MADURO COCINADO | AGUA AROMATICA",
+    "comensales": {
+      "desayuno": 139,
+      "almuerzo": 142,
+      "merienda": 117,
+      "total_raciones": 398
+    }
+  },
+  {
+    "fecha": "2026-03-09",
+    "hoja": "09-03-2026",
+    "desayuno": "ARROZ , PAPA CON CUERO Y HUEVO COCINADO, MADURO COCINADO | CAFE Y QUAKER",
+    "lunch": "EMPANADA DE QUESO Y JUGO DE PINA",
+    "almuerzo": "SOPA DE POLLO( ARVEJA, ZANAHORIA,PAPA) | ARROZ CON MENESTRA DE FREJOL ROJO TIERNO, CARNE DE TERNERA A LA PLANCHA, ENSALADA DE REMOLACHA CON ZANAHORIA | JUGO DE BABACO, FRUTA MANDARINA Y FUNDITA DE YOGURT",
+    "merienda": "ARROZ CON SANGO DE CAMARON , MADURO FRITO | AGUA AROMATICA",
+    "comensales": {
+      "desayuno": 168,
+      "almuerzo": 190,
+      "merienda": 108,
+      "total_raciones": 466
+    }
+  },
+  {
+    "fecha": "2026-03-10",
+    "hoja": "10-03-2026",
+    "desayuno": "ARROZ , MAJADO DE VERDE, BISTEC DE CARNE DE CERDO, HUEVO FRITO | QUAKER Y JAMAICA HELADA",
+    "lunch": "",
+    "almuerzo": "ENCEBOLLADO MIXTO ( ALBACORA CON CAMARON) PORCION DE ARROZ . CHIFLES , CANGUIL | JUGO DE LIMON Y DONA",
+    "merienda": "ARROZ CON PURE DE PAPA , FILETE DE CARNE DE CERDO, RODAJA DE TOMATE | AGUA AROMATICA HORCHATA",
+    "comensales": {
+      "desayuno": 150,
+      "almuerzo": 153,
+      "merienda": 108,
+      "total_raciones": 411
+    }
+  },
+  {
+    "fecha": "2026-03-11",
+    "hoja": "11-03-2026",
+    "desayuno": "ARROZ CON SECO DE POLLO ,PAPA SALTEADA | JUGO DE NARANJILLA , CAFE Y LECHE",
+    "lunch": "",
+    "almuerzo": "SOPA DE LEGUMBRES ( PAPA,ACELGA,CHOCLO, ZANAHORIA, QUE SO Y LECHE) | ARROZ CON MENESTRA DE LENTEJA, CHULETA A LA PLANCHA, ENSALADA RUSA ( ARVEJA, ZANAHORIA, FIDEO , CHOCLO, JAMON,VAINITA) | JUGO DE TOMATE DE ARBOL",
+    "merienda": "ARROZ VERDE CON CAMARON AL AJILLO | AGUA AROMATICA",
+    "comensales": {
+      "desayuno": 159,
+      "almuerzo": 161,
+      "merienda": 115,
+      "total_raciones": 435
+    }
+  },
+  {
+    "fecha": "2026-03-12",
+    "hoja": "12-03-2026",
+    "desayuno": "ARROZ CON BISTEC DE CARNE DE CERDO( PAPA, ZANAHORIA, ARVEJA) ENSALADA DE LECHUGA, EMPANADA DE QUESO | QUAKER",
+    "lunch": "",
+    "almuerzo": "PARRILLADA( CARNE DE TERNERA, POLLO, CHORIZO, PAPA, ARROZ ) | JUGO DE PINA Y PANCAKE",
+    "merienda": "ARROZ CON SECO DE COSTILLA , YUCA COCINADA, ENSALADA DE LECHUGA CON TOMATE | AGUA AROMATICA",
+    "comensales": {
+      "desayuno": 164,
+      "almuerzo": 166,
+      "merienda": 117,
+      "total_raciones": 447
+    }
+  },
+  {
+    "fecha": "2026-03-13",
+    "hoja": "13-03-2026",
+    "desayuno": "PORCION DE ARROZ , BOLON DE CHICHARRON , BISTEC DE CARNE , HUEVO FRITO , CURTIDO | JUGO DE MORA, CAFE Y UNA MANZANA",
+    "lunch": "",
+    "almuerzo": "CALDO DE PATA DE RES ( MOTE, GARBANZO,LECHE) | ARROZ CON MENESTRA DE LENTEJA,PESCADO FRITO ,PATACONES , ENSALADA DE LECHUGA CON TOMATE | JUGO DE SANDIA , GELATINA DE COLORES ( VERDE Y ROJA ) CON GRAGEAS",
+    "merienda": "ARROZ CON TALLARIN Y PRESA CON POLLO , PLATANO MADURO FRITO | AGUA AROMATICA JAMAICA",
+    "comensales": {
+      "desayuno": 164,
+      "almuerzo": 164,
+      "merienda": 124,
+      "total_raciones": 452
+    }
+  },
+  {
+    "fecha": "2026-03-14",
+    "hoja": "14-03-2026",
+    "desayuno": "ARROZ AMARILLO CON PAPAS CON CUERO, HUEVO DURO, ENSALADA DE LECHUGA CON TOMATE | JUGO DE NARANJILLA . CAFE",
+    "lunch": "",
+    "almuerzo": "SOPA DE FIDEO CON PAPA ,QUESO Y LECHE | ARROZ PURE DE PAPA CON POLLO BROSTEAR, ENSALADA DE BROCOLI ,LECHUGA Y ZANAHORIA | JUGO DE TOMATE DE ARBOL Y UNA MANZANA",
+    "merienda": "HOT DOG , PAPAS FRITAS | COCA COLA PERSONAL",
+    "comensales": {
+      "desayuno": 193,
+      "almuerzo": 185,
+      "merienda": 154,
+      "total_raciones": 532
+    }
+  },
+  {
+    "fecha": "2026-03-15",
+    "hoja": "15-03-2026",
+    "desayuno": "ARROZ CON MAJADO ( MAPAHUIRA ) BISTEC DE CARNE DE TERNERA | JUGO DE MORA , QUAKER",
+    "lunch": "",
+    "almuerzo": "SOPA DE MENUDENCIA DE POLLO (ARVEJA, ZANAHORIA, JENGIBRE, ARROSILLO) | ARROZ , SECO DE CERDO, PAPA SALTEADA, ENSALADA DE PEPINO Y TOMATE, CEBOLLA | JUGO DE TAMARINDO , HELADO POLITO",
+    "merienda": "ARROZ RELLENO ( CERDO , POLLO, SALCHICHA) MADURO FRITO. HUEVO FRITO | AGUA AROMATICA DE HIERBALUISA",
+    "comensales": {
+      "desayuno": 187,
+      "almuerzo": 184,
+      "merienda": 213,
+      "total_raciones": 584
+    }
+  },
+  {
+    "fecha": "2026-03-16",
+    "hoja": "16-03-2026",
+    "desayuno": "ARROZ , SECO DE COSTILLA DE TERNERA,YUCA COCINADA Y LECHUGA | JUGO DE MARACUYA, CAFE",
+    "lunch": "SANDWICH DE QUESO Y JUGO DE PINA",
+    "almuerzo": "CALDO DE CANGREJO ( VERDE, YUCA, MANI) MADURO COCINADO | JUGO DE MARACUYA , PORCION DE SANDIA",
+    "merienda": "ARROZ CON POLLO ,CHAMPINON Y PLATANO MADURO FRITO, | AGUA AROMATICA DE JAMAICA",
+    "comensales": {
+      "desayuno": 206,
+      "almuerzo": 237,
+      "merienda": 181,
+      "total_raciones": 624
+    }
+  },
+  {
+    "fecha": "2026-03-17",
+    "hoja": "17-03-2026",
+    "desayuno": "ARROZ DE SECO DE POLLO, PAPA COCINADA, | QUAKER ( CANELA, MARACUYA, NARANJILLA ) AGUA DE JAMAICA Y LIMONADA",
+    "lunch": "",
+    "almuerzo": "SOPA ARROZ DE CEBADA CON HUESO DE TERNERA ( COL, PAPA) | ARROZ CON CARNE APANADA ( MAIZ SABROSA, HUEVO) MENESTRA DE FREJOL , MANTEQUILLA ,ENSALADA PEPINO, TOMATE Y ZANAHORIA | JUGO DE NARANJILLA Y MONCAIBA",
+    "merienda": "ARROZZ CON FILETE DE PESCADO , PAPA FRITA | AGUA AROMATICA",
+    "comensales": {
+      "desayuno": 226,
+      "almuerzo": 228,
+      "merienda": 167,
+      "total_raciones": 621
+    }
+  },
+  {
+    "fecha": "2026-03-18",
+    "hoja": "18-03-2026",
+    "desayuno": "PORCION DE ARROZ CON MOTE SUCIO ( CHICHARRON Y MAPAHUIRA) HUEVO FRITO, CURTIDO CEBOLLA Y TOMATE, UNA EMPANADA DE QUESO | TAPIOCA Y CAFE",
+    "lunch": "JUGO DE NARANJILLA Y EMPANADA CROCANTE",
+    "almuerzo": "REPE LOJANO( GUINEO ALBERJA SECA , QUESO, LECHE , HIERBITA) | ARROZ , TORTILLA DE PAPA, FRITADA, CURTIDO,PLATANO FRITO | LIMONADA Y UN GUINEO MADURO",
+    "merienda": "ARROZ CON PURE DE PAPA, POLLO FRITO, LECHUGA | AGUA AROMATICA DE HIERBALUISA",
+    "comensales": {
+      "desayuno": 222,
+      "almuerzo": 224,
+      "merienda": 164,
+      "total_raciones": 610
+    }
+  },
+  {
+    "fecha": "2026-03-19",
+    "hoja": "19-03-2026",
+    "desayuno": "ARROZ CON MAJADO ( MAPAHUIRA) BISTEC DE CARNE CON ARVEJA ,ZANAHORIA Y PAPA | CAFE Y AGUA DE JAMAICA",
+    "lunch": "",
+    "almuerzo": "ARROZ MARINERO( CAMARON,CALAMAR, PULPO) CEBOLLIN, BROCHETA DE CAMARON , CEVICHE DE CAMARON ,PATACONES | JUGO DE MARACUYA Y HELADO",
+    "merienda": "ARROZ CON MENESTRA DE LENTEJA , CHORIZO,HUEVO FRITO, ENSALADA DE LECHUGA | AGUA AROMATICA DE HORCHATA",
+    "comensales": {
+      "desayuno": 230,
+      "almuerzo": 205,
+      "merienda": 149,
+      "total_raciones": 584
+    }
+  },
+  {
+    "fecha": "2026-03-20",
+    "hoja": "20-03-2026",
+    "desayuno": "EMPANADA DE VERDE DE POLLO, EMPANADA DE QUESO ( CEBOLLA CON TOMATE) HUEVO FRITO | CAFE Y QUAKER",
+    "lunch": "JUGO DE PINA CON DONA",
+    "almuerzo": "SOPA DE FIDEO CON PAPA QUESO Y LECHE | ARROZ CON CHULETA A LA PLANCHA , PAPA SALTEADA, ENSALADA RUSA ( ARVEJA, ZANAHORIA, JAMON, MAYONESA) | JUGO DE MORA",
+    "merienda": "HOT DOG | COLA PERSONAL",
+    "comensales": {
+      "desayuno": 158,
+      "almuerzo": 160,
+      "merienda": 112,
+      "total_raciones": 430
+    }
+  },
+  {
+    "fecha": "2026-03-21",
+    "hoja": "21-03-2026",
+    "desayuno": "PORCION DE ARROZ,5 PATACONES , PEDAZO DE QUESO, HUEVO FRITO, CURTIDO ( CEBOLLA Y TOMATE)PAN DE LECHE | CAFE Y LECHE",
+    "lunch": "",
+    "almuerzo": "SANCOCHO DE TERNERA ( VERDE ,YUCA , CHOCLO) | ARROZ CON MENESTRA DE FREJOL MANTEQUILLA , POLLO AL HORNO, ENSALADA DE LECHUGA CON TOMATE | JUGO DE LIMON",
+    "merienda": "ARROZ CON TALLARIN , SECO DE POLLO , MADURO COCINADO | AGUA AROMATICA DE JAMAICA",
+    "comensales": {
+      "desayuno": 206,
+      "almuerzo": 207,
+      "merienda": 174,
+      "total_raciones": 587
+    }
+  },
+  {
+    "fecha": "2026-03-22",
+    "hoja": "22-03-2026",
+    "desayuno": "MAJADO DE VERDE CON ESTOFADO DE CARNE DE RES ( ARVEJA,ZANAHORIA,MANI) | CAFE, JUGO DE TOMATE DE ARBOL",
+    "lunch": "",
+    "almuerzo": "SOPA DE MENUDENCIA DE POLLO ( ARVEJA,ZANAHORIA, PAPA) | ARROZ CON ESTOFADO DE CARNE DE CERDO , YUCA COCINADA, ENSALADA DE LECHUGA | LIMONADA",
+    "merienda": "ARROZ CON PAPA FRITA, PECHUGA DE POLLO A LA PLANCHA | AGUA AROMATICA DE HORCHATA",
+    "comensales": {
+      "desayuno": 209,
+      "almuerzo": 205,
+      "merienda": 169,
+      "total_raciones": 583
+    }
+  },
+  {
+    "fecha": "2026-03-23",
+    "hoja": "23-03-2026",
+    "desayuno": "ARROZ CON PAPA CON CUERO ( MANI) HUEVO COCINADO | QUAKER",
+    "lunch": "JUGO DE PINA Y EMPANADA DE QUESO",
+    "almuerzo": "SOPA DE LEGUMBRES( ACELGA, PAPA, CHOCLO DESGRANADO,, ZANAHORIA, QUESO Y LECHE | ARROZ CON MENESTRA DE LENTEJA, FILETE DE CERDO A LA PLANCHA,PAPA SALTEADA, ENSALADA DE PEPINO, ZANAHORIA,TOMATE | JUGO DE NARANJILLA Y PORCION DE SANDIA",
+    "merienda": "ARROZ RELLANO ( POLLO, CHORIZO, CARNE DE CERDO) HUEVO FRITO, MADURO COCINADO | AGUA AROMATICA DE JAMAICA HELADA",
+    "comensales": {
+      "desayuno": 204,
+      "almuerzo": 235,
+      "merienda": 132,
+      "total_raciones": 571
+    }
+  },
+  {
+    "fecha": "2026-03-24",
+    "hoja": "24-03-2026",
+    "desayuno": "ARROZ CON SECO DE POLLO, PAPA COCINADA | CAFE Y JUGO DE NARANJILLA",
+    "lunch": "",
+    "almuerzo": "SOPA DE FIDEO CON PAPA, LECHE Y QUESO | PORCION DE ARROZ , LLAPINGACHO( TORTILLA DE PAPA,HUEVO FRITO,CHORIZO, CARNE DE TERNERA, SALSA DE MANI , ENSALADA DE ZANAHORIA Y REMOLACHA | JUGO DE MORA",
+    "merienda": "ARROZ CON SECO DE CARNE DE CERDO, YUCA COCINADA | AGUA AROMATICA DE HIERBA LUISA CON PAN",
+    "comensales": {
+      "desayuno": 152,
+      "almuerzo": 185,
+      "merienda": 132,
+      "total_raciones": 469
+    }
+  },
+  {
+    "fecha": "2026-03-25",
+    "hoja": "25-03-2026",
+    "desayuno": "ARROZ CON MAJADO CON CUERITO DE CERDO, ESTOFADO DE POLLO (ARVEJA,PAPA,ZANAHORIA) | CAFE Y JUGO DE FRUTILLA",
+    "lunch": "",
+    "almuerzo": "PORCION DE ARROZ | TAPADO ARRECHO VERDE ( CHORIZO, POLLO, CERDO, HUEVO DURO) | JUGO DE TOMATE DE ARBOL, HELADO",
+    "merienda": "ARROZ CON CARNE AL JUGO ( PRESA) ENSALADA DE CHOCLO DESGRANADO Y ZANAHORIA | AGUA AROMATICA DE HORCHATA",
+    "comensales": {
+      "desayuno": 184,
+      "almuerzo": 186,
+      "merienda": 129,
+      "total_raciones": 499
+    }
+  },
+  {
+    "fecha": "2026-03-26",
+    "hoja": "26-03-2026",
+    "desayuno": "ARROZ CON SECO DE CARNE( CEBOLLA, TOMATE, PIMIENTO) HUEVO FRITO , RODAJA DE TOMATE | CAFE Y QUAKER",
+    "lunch": "",
+    "almuerzo": "MENESTRON ( FIDEO MACARRON, PAPA, FREJOL BOLON, HUESO DE CERDO) | ARROZ, MENESTRA DE LENTEJA, POLLO BROASTER, PATACONES | JUGO DE MARACUYA Y DONA",
+    "merienda": "ARROZ CON PURE DE PAPA, FILETE DE CERDO A LA PLANCHA, PLATANO COCINADO | AGUA AROMATICA DE JAMAICA",
+    "comensales": {
+      "desayuno": 179,
+      "almuerzo": 181,
+      "merienda": 128,
+      "total_raciones": 488
+    }
+  },
+  {
+    "fecha": "2026-03-27",
+    "hoja": "27-03-2026",
+    "desayuno": "PORCION DE ARROZ , MOTE SUCIO ( MAPAHUIRA, CHICHARRON) HUEVO FRITO, CURTIDO ( CEBOLLA Y TOMATE) | CAFE Y JUGO DE MARACUYA",
+    "lunch": "ENSALADA DE FRUTAS( NARANJA , SANDIA Y GUINEO)",
+    "almuerzo": "SOPA DE HUESO DE RES CON LEGUMBRES, FREJOL TIERNO | ARROZ CON MENESTRA DE FREJOL BOLON SECO , CHULETA, PATACONES, ENSALADA DE LECHUGA Y TOMATE | JUGO DE PINA",
+    "merienda": "ARROZ CON TALLARIN DE POLLO , MADURO COCINADO | AGUA AROMATICA DE HIERBA LUISA",
+    "comensales": {
+      "desayuno": 179,
+      "almuerzo": 178,
+      "merienda": 124,
+      "total_raciones": 481
+    }
+  },
+  {
+    "fecha": "2026-03-28",
+    "hoja": "28-03-2026",
+    "desayuno": "ARROZ , SECO DE COSTILLA,PAPA SALTEADA,LECHUGA CON SAL Y LIMON | CAFE, JUGO DE MARACUYA",
+    "lunch": "",
+    "almuerzo": "SOPA DE MENUDENCIA( ARVEJA,ZANAHORIA Y PAPA) | ARROZ , POLLO EN SALSA DE CHAMPINON, PATACONES, ENSALADA DE PEPINO Y TOMATE | JUGO DE TAMARINDO",
+    "merienda": "HAMBURGUESA( CARNE MOLIDA, HUEVO FRITO, LECHUGA, TOMATE ) PAPAS FRITAS LECHUGA Y RODAJA DE TOMATE, | COLA PERSONAL",
+    "comensales": {
+      "desayuno": 153,
+      "almuerzo": 154,
+      "merienda": 127,
+      "total_raciones": 434
+    }
+  },
+  {
+    "fecha": "2026-03-29",
+    "hoja": "29-03-2026",
+    "desayuno": "ARROZ, MAJADO ,BISTEC DE CARNE , HUEVO FRITO | CAFE Y JUGO DE TOMATE DE ARBOL",
+    "lunch": "",
+    "almuerzo": "SOPA DE FIDEO CON PAPA , QUESO Y LECHE | ARROZ CON ENCOCADO DE CARNE DE CERDO, YUCA COCINADO, MADURO FRITO, LECHUGA | JUGO DE NARANJILLA , HELADO POLITO",
+    "merienda": "ARROZ , MENESTRA DE LENTEJA, FILETE DE POLLO A LA PLANCHA, RODAJA DE TOMATE | AGUA AROMATICA HIERBA LUISA",
+    "comensales": {
+      "desayuno": 155,
+      "almuerzo": 155,
+      "merienda": 130,
+      "total_raciones": 440
+    }
+  },
+  {
+    "fecha": "2026-03-30",
+    "hoja": "30-03-2026",
+    "desayuno": "ARROZ, SECO DE COSTILLA DE RES, YUCA COCINADA | CAFE, JUGO DE TOMATE DE ARBOL",
+    "lunch": "",
+    "almuerzo": "HORNADO, MOTE, 2 TORTILLAS DE PAPA, CURTIDO ( CEBOLLA, TOMATE )PLATANO MADURO, SALSA DE QUESO | JUGO DE NARANJA Y COLA | GELATINA CON GALLETA",
+    "merienda": "ARROZ , SECO DE POLLO. MADURO COCINADO | AGUA AROMATICA HORCHATA",
+    "comensales": {
+      "desayuno": 157,
+      "almuerzo": 184,
+      "merienda": 128,
+      "total_raciones": 469
+    }
+  },
+  {
+    "fecha": "2026-03-31",
+    "hoja": "31-03-2026",
+    "desayuno": "SECO DE CARNE DE CERDO,YUCA, HUEVO FRITO | JUGO DE TOMATE DE ARBOL. CAFE",
+    "lunch": "",
+    "almuerzo": "SOPA DE HUESO BLANCO( YUCA, VERDE Y CHOCLO) | ARROZ , MENESTRA DE FREJOL BOLON SECO, POLLO BROASTER, PATACONES, ENSALADA DE ZANAHORIA , COL | JUGO NARANJA",
+    "merienda": "ARROZ TALLARIN DE CARNE, MADURO COCINADO | AGUA AROMATICA DE JAMAICA, PAN",
+    "comensales": {
+      "desayuno": 258,
+      "almuerzo": 260,
+      "merienda": 138,
+      "total_raciones": 656
+    }
+  }
+]

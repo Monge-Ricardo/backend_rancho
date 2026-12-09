@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: backend-rancho-gualaquiza
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: "gemini-2.5-flash"
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: TARIFA_DESAYUNO
+        value: "1.55"
+      - key: TARIFA_ALMUERZO
+        value: "3.05"
+      - key: TARIFA_MERIENDA
+        value: "1.55"
+      - key: BIDONES_AGUA_FIJOS
+        value: "12"
+      - key: CILINDROS_GAS_FIJOS
+        value: "4"
