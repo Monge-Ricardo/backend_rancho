@@ -149,7 +149,10 @@ def test_generar_lista_con_foto_confronta_multipart(monkeypatch):
             "lunch": "",
             "almuerzo": "SOPA DE HUESO BLANCO | ARROZ CON CHULETA Y MENESTRA DE FREJOL | MANZANA",
             "merienda": "ARROZ CON ESTOFADO DE RES | AGUA AROMATICA CON PAN",
-            "comensales_manual": "",  # Android Multipart suele enviar string vacío cuando es opcional
+            "comensales_manual": "null",  # Swagger UI pre-rellena "null" en campos string|null
+            "comensales_desayuno": "null",
+            "comensales_almuerzo": "",
+            "comensales_merienda": "None",
         },
     )
     assert resp.status_code == 200

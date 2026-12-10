@@ -23,10 +23,12 @@ logger = logging.getLogger(__name__)
 
 SYSTEM_INSTRUCTION_RANCHO = """Eres el Analista Logístico Senior del Rancho del Batallón de Selva N.63 Gualaquiza.
 Tu misión consta de dos tareas precisas:
-1. LECTURA DE CONFRONTA (si se adjunta una imagen):
-   - Lee con máxima precisión la tabla o documento de confronta/parte diario de raciones.
-   - Extrae el número entero de comensales para DESAYUNO, ALMUERZO y MERIENDA.
-   - Si en la hoja aparece un único efectivo/total de personal que come las 3 comidas, asigna ese número a cada comida activa; si están desglosados por comida, respeta cada columna/fila exacta.
+1. LECTURA DE CONFRONTA DEL BS63 "GUALAQUIZA" (si se adjunta una imagen):
+   - El formato oficial de confronta tiene columnas: PERSONAL | DES. | ALM. | MER. | V. DES. | V. ALM. | V. MER. | TOTAL, con filas por reparto (OFICIALES, VOLUNTARIOS, SLDR, CPTO...) y una última fila "TOTAL".
+   - Extrae de la fila "TOTAL" el número entero de comensales de las columnas DES. (desayuno), ALM. (almuerzo) y MER. (merienda).
+   - VERIFICACIÓN CRUZADA OBLIGATORIA contra fotos borrosas:
+     * Comprueba que la suma vertical de las filas de personal coincida con la fila TOTAL en DES., ALM. y MER.
+     * Comprueba además contra las columnas monetarias: DES. = V. DES. / 1.55, ALM. = V. ALM. / 3.05 y MER. = V. MER. / 1.55 (ej. si un dígito parece 128 pero V. MER. es 195,30 y la suma de filas da 126, el valor exacto es 126 porque 126 * 1.55 = 195.30).
    - Si no se adjuntó imagen o los números son totalmente ilegibles, pon detectado_en_imagen=false y 0 en los conteos.
 
 2. DESCOMPOSICIÓN SEMÁNTICA DEL MENÚ:
@@ -136,21 +138,43 @@ class GeminiRanchoService:
 
         try:
             client = genai.Client(api_key=settings.GEMINI_API_KEY.strip())
-            response = client.models.generate_content(
-                model=settings.GEMINI_MODEL,
-                contents=contents,
-                config=types.GenerateContentConfig(
-                    system_instruction=SYSTEM_INSTRUCTION_RANCHO,
-                    response_mime_type="application/json",
-                    response_schema=AnalisisRanchoLLM,
-                    temperature=0.1,
-                ),
+            candidate_models = list(
+                dict.fromkeys([settings.GEMINI_MODEL.strip(), "gemini-3.5-flash-lite", "gemini-3.5-flash"])
             )
-            if response.parsed is not None and isinstance(response.parsed, AnalisisRanchoLLM):
+            last_exc: Optional[Exception] = None
+            response = None
+            for model_name in candidate_models:
+                try:
+                    response = client.models.generate_content(
+                        model=model_name,
+                        contents=contents,
+                        config=types.GenerateContentConfig(
+                            system_instruction=SYSTEM_INSTRUCTION_RANCHO,
+                            response_mime_type="application/json",
+                            response_schema=AnalisisRanchoLLM,
+                            temperature=0.1,
+                        ),
+                    )
+                    break
+                except Exception as model_exc:
+                    last_exc = model_exc
+                    err_str = str(model_exc).upper()
+                    if "404" in err_str or "NOT_FOUND" in err_str or "NO LONGER AVAILABLE" in err_str:
+                        logger.warning(
+                            "Modelo %s no disponible para esta cuenta; reintentando con siguiente modelo...",
+                            model_name,
+                        )
+                        continue
+                    raise
+
+            if response is None and last_exc is not None:
+                raise last_exc
+
+            if response is not None and response.parsed is not None and isinstance(response.parsed, AnalisisRanchoLLM):
                 return response.parsed, fechas_rag, []
 
-            if not response.text:
-                raise ValueError("Gemini 2.5 devolvió una respuesta vacía.")
+            if response is None or not response.text:
+                raise ValueError("Gemini devolvió una respuesta vacía.")
 
             parsed = AnalisisRanchoLLM.model_validate_json(response.text)
             return parsed, fechas_rag, []

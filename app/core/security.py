@@ -14,6 +14,13 @@ bearer_scheme = HTTPBearer(auto_error=False)
 _SALT = b"rancho-gualaquiza-pbkdf2-salt-v1"
 
 
+def _get_jwt_signing_key() -> str:
+    raw = settings.JWT_SECRET_KEY.encode("utf-8")
+    if len(raw) >= 32:
+        return settings.JWT_SECRET_KEY
+    return hashlib.sha256(raw).hexdigest()
+
+
 def _hash_password(password: str) -> str:
     dk = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), _SALT, 120_000)
     return dk.hex()
@@ -67,7 +74,7 @@ def create_access_token(user: UserInfo) -> str:
         "iat": int(now.timestamp()),
         "exp": int(expire.timestamp()),
     }
-    return jwt.encode(payload, settings.JWT_SECRET_KEY, algorithm=settings.JWT_ALGORITHM)
+    return jwt.encode(payload, _get_jwt_signing_key(), algorithm=settings.JWT_ALGORITHM)
 
 
 def get_current_user(
@@ -83,7 +90,7 @@ def get_current_user(
     try:
         payload = jwt.decode(
             token,
-            settings.JWT_SECRET_KEY,
+            _get_jwt_signing_key(),
             algorithms=[settings.JWT_ALGORITHM],
         )
         username = payload.get("sub")

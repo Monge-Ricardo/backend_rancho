@@ -12,9 +12,9 @@ class Settings(BaseSettings):
     VERSION: str = "1.0.0"
     API_V1_STR: str = "/api/v1"
 
-    # Gemini 2.5 configuration
+    # Gemini configuration
     GEMINI_API_KEY: str = ""
-    GEMINI_MODEL: str = "gemini-2.5-flash"
+    GEMINI_MODEL: str = "gemini-3.5-flash-lite"
 
     # JWT Security
     JWT_SECRET_KEY: str = "rancho-gualaquiza-dev-secret-key-change-in-prod"

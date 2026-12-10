@@ -14,7 +14,7 @@ def _parse_optional_int(raw_val: Optional[str], field_name: str) -> Optional[int
     if raw_val is None:
         return None
     cleaned = raw_val.strip()
-    if not cleaned:
+    if cleaned.lower() in {"", "null", "none", "undefined"}:
         return None
     try:
         val = int(cleaned)
@@ -45,13 +45,13 @@ async def generar_lista_rancho(
     lunch: str = Form(default="", description="Menú del lunch (opcional)"),
     almuerzo: str = Form(default="", description="Menú del almuerzo"),
     merienda: str = Form(default="", description="Menú de la merienda"),
-    comensales_manual: Optional[str] = Form(
-        default=None,
-        description="Número de comensales por comida (respaldo manual si no se sube foto o está borrosa)",
+    comensales_manual: str = Form(
+        default="",
+        description="Opcional: comensales por comida (dejar vacío si subes foto de la confronta)",
     ),
-    comensales_desayuno: Optional[str] = Form(default=None),
-    comensales_almuerzo: Optional[str] = Form(default=None),
-    comensales_merienda: Optional[str] = Form(default=None),
+    comensales_desayuno: str = Form(default="", description="Opcional: override manual desayuno"),
+    comensales_almuerzo: str = Form(default="", description="Opcional: override manual almuerzo"),
+    comensales_merienda: str = Form(default="", description="Opcional: override manual merienda"),
     _current_user: UserInfo = Depends(get_current_user),
 ) -> GenerarListaResponse:
     des_txt = (desayuno or "").strip()
