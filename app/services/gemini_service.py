@@ -1,5 +1,6 @@
 import io
 import logging
+import time
 from typing import Optional
 
 from fastapi import HTTPException, status
@@ -138,12 +139,41 @@ class GeminiRanchoService:
 
         try:
             client = genai.Client(api_key=settings.GEMINI_API_KEY.strip())
+            configured_model = settings.GEMINI_MODEL.strip()
+            # Evitar llamadas 404 innecesarias si en el entorno quedó configurado gemini-2.5-flash
+            if configured_model in {"", "gemini-2.5-flash", "models/gemini-2.5-flash"}:
+                configured_model = "gemini-3.5-flash-lite"
+
             candidate_models = list(
-                dict.fromkeys([settings.GEMINI_MODEL.strip(), "gemini-3.5-flash-lite", "gemini-3.5-flash"])
+                dict.fromkeys(
+                    [
+                        configured_model,
+                        "gemini-3.5-flash-lite",
+                        "gemini-3.5-flash",
+                        "gemini-3.1-flash-lite",
+                        "gemini-3.8-flash",
+                    ]
+                )
+            )
+            transient_markers = (
+                "404",
+                "NOT_FOUND",
+                "NO LONGER AVAILABLE",
+                "503",
+                "UNAVAILABLE",
+                "OVERLOADED",
+                "429",
+                "RESOURCE_EXHAUSTED",
+                "QUOTA",
+                "500",
+                "502",
+                "504",
+                "INTERNAL",
+                "DEADLINE_EXCEEDED",
             )
             last_exc: Optional[Exception] = None
             response = None
-            for model_name in candidate_models:
+            for idx, model_name in enumerate(candidate_models):
                 try:
                     response = client.models.generate_content(
                         model=model_name,
@@ -159,11 +189,14 @@ class GeminiRanchoService:
                 except Exception as model_exc:
                     last_exc = model_exc
                     err_str = str(model_exc).upper()
-                    if "404" in err_str or "NOT_FOUND" in err_str or "NO LONGER AVAILABLE" in err_str:
+                    if any(marker in err_str for marker in transient_markers):
                         logger.warning(
-                            "Modelo %s no disponible para esta cuenta; reintentando con siguiente modelo...",
+                            "Fallo temporal/disponibilidad en modelo %s (%s); saltando al siguiente modelo de respaldo...",
                             model_name,
+                            model_exc,
                         )
+                        if idx < len(candidate_models) - 1:
+                            time.sleep(0.6)
                         continue
                     raise
 
@@ -182,7 +215,7 @@ class GeminiRanchoService:
         except HTTPException:
             raise
         except Exception as exc:
-            logger.exception("Error invocando Gemini 2.5 (%s): %s", settings.GEMINI_MODEL, exc)
+            logger.exception("Error invocando Gemini (%s): %s", settings.GEMINI_MODEL, exc)
             if permitir_fallback_local:
                 analisis_fb = self._analisis_heuristico_respaldo(desayuno, lunch, almuerzo, merienda)
                 return (
@@ -192,7 +225,7 @@ class GeminiRanchoService:
                 )
             raise HTTPException(
                 status_code=status.HTTP_502_BAD_GATEWAY,
-                detail=f"Error al procesar la confronta con Gemini 2.5: {str(exc)}",
+                detail=f"Error al procesar la confronta con Gemini: {str(exc)}",
             ) from exc
 
     def _analisis_heuristico_respaldo(

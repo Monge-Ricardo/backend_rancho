@@ -169,3 +169,70 @@ def test_generar_lista_con_foto_confronta_multipart(monkeypatch):
     assert data["balance"]["saldo_actual"] == 0.0
     assert data["total_estimado"] == data["balance"]["ingresos_confronta"]
     assert len(data["materiales"]) > 8
+
+
+def test_failover_automatico_ante_503_y_429_de_google(monkeypatch):
+    from app.core.config import settings
+    from google import genai
+
+    called_models: list[str] = []
+
+    class FakeResponse:
+        def __init__(self):
+            self.parsed = AnalisisRanchoLLM(
+                comensales_confronta=ComensalesExtraidosLLM(
+                    detectado_en_imagen=True,
+                    desayuno=145,
+                    almuerzo=147,
+                    merienda=126,
+                    observacion_confronta="OK tras failover.",
+                ),
+                comidas=[
+                    AnalisisTiempoComidaLLM(
+                        tiempo="almuerzo",
+                        lleva_arroz=True,
+                        lleva_huevo_unidad=False,
+                        lleva_pan_unidad=False,
+                        proteinas_rigidas=[
+                            ProteinaRigidaLLM(tipo_regla="CARNE_PURA", especie_catalogo="CHULETA")
+                        ],
+                        frutas_por_unidad=[],
+                    )
+                ],
+                insumos_secundarios=[
+                    InsumoSecundarioLLM(especie_catalogo="PAPA", cantidad_sugerida=50)
+                ],
+                resumen_ejecutivo="Recuperado automáticamente tras 503.",
+            )
+            self.text = ""
+
+    class FakeModels:
+        def generate_content(self, model, contents, config):
+            called_models.append(model)
+            if len(called_models) == 1:
+                raise RuntimeError("503 UNAVAILABLE. {'error': {'code': 503, 'status': 'UNAVAILABLE'}}")
+            if len(called_models) == 2:
+                raise RuntimeError("429 RESOURCE_EXHAUSTED. Quota exceeded.")
+            return FakeResponse()
+
+    class FakeClient:
+        def __init__(self, api_key):
+            self.models = FakeModels()
+
+    monkeypatch.setattr(settings, "GEMINI_API_KEY", "fake-valid-key-for-test")
+    monkeypatch.setattr(settings, "GEMINI_MODEL", "gemini-2.5-flash")
+    monkeypatch.setattr(genai, "Client", FakeClient)
+
+    analisis, _rag, adv = gemini_rancho_service.analizar_confronta_y_menu(
+        desayuno="",
+        lunch="",
+        almuerzo="ARROZ CON CHULETA",
+        merienda="",
+        foto_bytes=_make_dummy_confronta_jpeg(),
+    )
+    # Verifica que ignoró gemini-2.5-flash sin llamarlo y saltó 503 -> 429 -> 3er modelo exitoso
+    assert "gemini-2.5-flash" not in called_models
+    assert called_models == ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.1-flash-lite"]
+    assert analisis.comensales_confronta.almuerzo == 147
+    assert adv == []
+
